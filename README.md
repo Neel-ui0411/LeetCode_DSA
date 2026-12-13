@@ -49,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
