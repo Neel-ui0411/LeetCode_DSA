@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0283-move-zeroes) |
@@ -72,5 +73,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0119-pascals-triangle-ii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
