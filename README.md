@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3983-subsequence-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
