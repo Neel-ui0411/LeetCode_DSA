@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0283-move-zeroes) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3983-subsequence-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3983-subsequence-after-one-replacement) |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0507-perfect-number) |
