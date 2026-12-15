@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0507-perfect-number) |
 ## Binary Search
 |  |
 | ------- |
