@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0119-pascals-triangle-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0204-count-primes) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
@@ -175,4 +177,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
