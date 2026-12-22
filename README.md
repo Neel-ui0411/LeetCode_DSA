@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
 | [2295-replace-elements-in-an-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0229-majority-element-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -109,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
@@ -174,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
