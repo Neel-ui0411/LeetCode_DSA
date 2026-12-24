@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0507-perfect-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -205,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
