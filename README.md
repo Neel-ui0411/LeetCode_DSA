@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -147,10 +149,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Quicksort
 |  |
