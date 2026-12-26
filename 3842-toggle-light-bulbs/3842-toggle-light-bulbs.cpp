@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        vector<bool> on(101, false);
+        bool on[101] = {};
 
         for (int bulb : bulbs) {
             on[bulb] = !on[bulb];
