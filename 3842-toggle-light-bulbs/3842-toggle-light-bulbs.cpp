@@ -1,20 +1,20 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        vector<int> ans(101, 0);
+        vector<bool> on(101, false);
 
-        for (int i = 0; i < bulbs.size(); i++) {
-            ans[bulbs[i]] = 1 - ans[bulbs[i]];
+        for (int bulb : bulbs) {
+            on[bulb] = !on[bulb];
         }
 
-        vector<int> result;
+        vector<int> ans;
 
         for (int i = 1; i <= 100; i++) {
-            if (ans[i] == 1) {
-                result.push_back(i);
+            if (on[i]) {
+                ans.push_back(i);
             }
         }
 
-        return result;
+        return ans;
     }
 };
