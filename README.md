@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0507-perfect-number) |
 | [0672-bulb-switcher-ii](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Neel-ui0411/LeetCode_DSA/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
