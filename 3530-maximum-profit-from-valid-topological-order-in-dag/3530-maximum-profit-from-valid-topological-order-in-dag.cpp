@@ -2,42 +2,42 @@
 class Solution {
 public:
     long long maxProfit(int n, vector<vector<int>>& edges, vector<int>& score) {
-        
+
+        int N = 1 << n;
+
         vector<int> pre(n, 0);
 
         for (auto &e : edges) {
             pre[e[1]] |= (1 << e[0]);
         }
 
-        int total = 1 << n;
+        vector<long long> dp(N, 0);
 
-        vector<long long> dp(total, -1);
+        for (int mask = 1; mask < N; mask++) {
 
-        dp[0] = 0;
+            dp[mask] = -1;
 
-        for (int mask = 0; mask < total; mask++) {
+            int pos = __builtin_popcount(mask);
 
-            if (dp[mask] == -1)
-                continue;
+            int bits = mask;
 
-            int pos = __builtin_popcount(mask) + 1;
+            while (bits) {
+                int bit = bits & -bits;
+                int i = __builtin_ctz(bit);
 
-            for (int i = 0; i < n; i++) {
+                int prev = mask ^ bit;
 
-                if (mask & (1 << i))
-                    continue;
+                if (dp[prev] != -1 &&
+                    (pre[i] & prev) == pre[i]) {
 
-                if ((pre[i] & mask) == pre[i]) {
-
-                    int newMask = mask | (1 << i);
-
-                    long long profit = dp[mask] + 1LL * score[i] * pos;
-
-                    dp[newMask] = max(dp[newMask], profit);
+                    dp[mask] = max(dp[mask],
+                        dp[prev] + 1LL * score[i] * pos);
                 }
+
+                bits -= bit;
             }
         }
 
-        return dp[total - 1];
+        return dp[N - 1];
     }
 };
