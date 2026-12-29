@@ -11,30 +11,33 @@ public:
             pre[e[1]] |= (1 << e[0]);
         }
 
-        vector<long long> dp(N, 0);
+        vector<int> dp(N, -1);
+        dp[0] = 0;
 
-        for (int mask = 1; mask < N; mask++) {
+        for (int mask = 0; mask < N; mask++) {
 
-            dp[mask] = -1;
+            if (dp[mask] == -1) continue;
 
-            int pos = __builtin_popcount(mask);
+            int pos = __builtin_popcount((unsigned)mask) + 1;
 
-            int bits = mask;
+            int available = (N - 1) ^ mask;
 
-            while (bits) {
-                int bit = bits & -bits;
-                int i = __builtin_ctz(bit);
+            while (available) {
 
-                int prev = mask ^ bit;
+                int bit = available & -available;
+                int i = __builtin_ctz((unsigned)bit);
 
-                if (dp[prev] != -1 &&
-                    (pre[i] & prev) == pre[i]) {
+                if ((pre[i] & mask) == pre[i]) {
 
-                    dp[mask] = max(dp[mask],
-                        dp[prev] + 1LL * score[i] * pos);
+                    int next = mask | bit;
+
+                    int val = dp[mask] + score[i] * pos;
+
+                    if (val > dp[next])
+                        dp[next] = val;
                 }
 
-                bits -= bit;
+                available ^= bit;
             }
         }
 
